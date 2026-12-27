@@ -1,24 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gagan's Resume</title>
-    <style>
-        body, html {
-            margin: 0;
-            padding: 0;
-            height: 100%;
-            overflow: hidden;
-        }
-        iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12141f">
+  <title>Gagan Kumar: Projects</title>
+  <meta name="description" content="Projects by Gagan Kumar, including a browser extension, an autonomous car simulation and machine learning work.">
+  <link rel="canonical" href="https://project.sgagankumar.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gagan Kumar">
+  <meta property="og:title" content="Gagan Kumar: Projects">
+  <meta property="og:description" content="Projects by Gagan Kumar, including a browser extension, an autonomous car simulation and machine learning work.">
+  <meta property="og:url" content="https://project.sgagankumar.dev/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <embed src="https://project.github.io/Gagan_Kumar_Resume.pdf" width="100%" height="100%" type="application/pdf">
+  <a class="skip" href="#projects">Skip to projects</a>
+  <div class="wrap">
+    <header>
+      <nav class="links top" aria-label="Profiles">
+        <a href="https://www.sgagankumar.dev">Website</a>
+        <a href="https://resume.sgagankumar.dev">Resume</a>
+        <a href="https://github.com/sgagankumar">GitHub</a>
+      </nav>
+      <h1>Gagan Kumar</h1>
+      <p class="intro">Things I've built and shared.</p>
+    </header>
+
+    <main id="projects" tabindex="-1" aria-label="Projects">
+      <ul class="cards" role="list">
+
+        <!-- ==================== PROJECT CARDS: START ====================
+             To add a project, copy one <li class="card"> block, then change
+             the name, description, both links and both aria-labels.
+             Cards appear in the order they are listed here.
+             The first card is shown larger, as the featured project. -->
+
+        <li class="card">
+          <h2>Workspace Link Copier</h2>
+          <p>Browser extension that copies a shareable link to the exact Gmail email or Google Sheets cell in one click.</p>
+          <div class="links">
+            <a href="/workspace-link-copier/" aria-label="Open Workspace Link Copier">Open</a>
+            <a href="https://github.com/sgagankumar/workspace-link-copier" aria-label="Source for Workspace Link Copier">Source</a>
+          </div>
+        </li>
+
+        <li class="card">
+          <h2>GhostCar</h2>
+          <p>Autonomous car simulation driven by a convolutional neural network trained with behavioral cloning.</p>
+          <div class="links">
+            <a href="/GhostCar-Training/" aria-label="Open GhostCar">Open</a>
+            <a href="https://github.com/sgagankumar/GhostCar-Training" aria-label="Source for GhostCar">Source</a>
+          </div>
+        </li>
+
+        <li class="card">
+          <h2>Neural Network Classifications</h2>
+          <p>Machine learning models compared on dataset classification.</p>
+          <div class="links">
+            <a href="/ML-Neural-Networks-Classifications/" aria-label="Open Neural Network Classifications">Open</a>
+            <a href="https://github.com/sgagankumar/ML-Neural-Networks-Classifications" aria-label="Source for Neural Network Classifications">Source</a>
+          </div>
+        </li>
+
+        <li class="card">
+          <h2>Resume</h2>
+          <p>My current resume, as a PDF.</p>
+          <div class="links">
+            <a href="/resume/" aria-label="Open Resume">Open</a>
+            <a href="https://github.com/sgagankumar/resume" aria-label="Source for Resume">Source</a>
+          </div>
+        </li>
+
+        <li class="card">
+          <h2>Personal Website</h2>
+          <p>More about me, at www.sgagankumar.dev.</p>
+          <div class="links">
+            <a href="https://www.sgagankumar.dev" aria-label="Open Personal Website">Open</a>
+          </div>
+        </li>
+
+        <!-- ==================== PROJECT CARDS: END ==================== -->
+
+      </ul>
+    </main>
+  </div>
 </body>
 </html>
